@@ -7,7 +7,7 @@
   "healthIcon": {
     "id": "La",
     "scale": 1,
-    "flipX": true,
+    "flipX": false,
     "isPixel": false,
     "offsets": [
       0,

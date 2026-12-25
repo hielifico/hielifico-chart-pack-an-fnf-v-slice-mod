@@ -13,7 +13,7 @@ class TitleBadge extends Module {
 
         if (Std.isOfType(event.targetState, TitleState)) {
             var badge = new FunkinSprite();
-            badge.loadGraphic(Paths.image('ui/mi_simbolo_hk'));
+            badge.loadGraphic(Paths.image('ui/hielifico'));
             
             badge.x = 20;
             badge.y = 20;

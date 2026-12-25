@@ -1,0 +1,13 @@
+{
+  "title": "hielifico chart pack",
+  "description": "It adds one level, planning on adding more.",
+  "contributors": [
+    {
+      "name": "hielifico",
+      "role": "Making mod"
+    }
+  ],
+  "api_version": "0.8.8",
+  "mod_version": "0.1.0",
+  "license": "CC BY 4.0,MIT"
+}

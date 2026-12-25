@@ -1,0 +1,82 @@
+{
+  "version": "1.0.0",
+  "name": "La",
+  "renderType": "sparrow",
+  "assetPath": "characters/La",
+  "scale": 0.7,
+  "healthIcon": {
+    "id": "La",
+    "scale": 1,
+    "flipX": true,
+    "isPixel": false,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "offsets": [
+    0,
+    0
+  ],
+  "cameraOffsets": [
+    0,
+    0
+  ],
+  "isPixel": false,
+  "danceEvery": 1,
+  "singTime": 8,
+  "flipX": true,
+  "startingAnimation": "idle",
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "frameRate": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "singLEFT",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "frameRate": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "singDOWN",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "frameRate": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "singUP",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "frameRate": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "singRIGHT",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "frameRate": 24
+    }
+  ]
+}

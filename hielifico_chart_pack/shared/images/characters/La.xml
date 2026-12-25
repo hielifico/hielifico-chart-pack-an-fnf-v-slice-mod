@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="La.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="singRIGHT0000" x="828" y="0" width="828" height="594" frameX="-272" frameY="-166" frameWidth="1246" frameHeight="852"/>
+	<SubTexture name="singUP0000" x="0" y="0" width="828" height="594" frameX="-272" frameY="-166" frameWidth="1246" frameHeight="852"/>
+	<SubTexture name="singDOWN0000" x="1656" y="0" width="828" height="594" frameX="-272" frameY="-166" frameWidth="1246" frameHeight="852"/>
+	<SubTexture name="singLEFT0000" x="828" y="594" width="828" height="594" frameX="-272" frameY="-166" frameWidth="1246" frameHeight="852"/>
+	<SubTexture name="idle0000" x="0" y="594" width="828" height="594" frameX="-272" frameY="-166" frameWidth="1246" frameHeight="852"/>
+</TextureAtlas>

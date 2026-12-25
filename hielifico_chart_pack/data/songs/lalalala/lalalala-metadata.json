@@ -1,0 +1,56 @@
+{
+  "version": "2.2.4",
+  "songName": "Lalalala",
+  "artist": "hielifico",
+  "charter": "hielifico",
+  "divisions": 96,
+  "looped": false,
+  "offsets": {
+    "instrumental": 0,
+    "altInstrumentals": {},
+    "vocals": {},
+    "altVocals": {}
+  },
+  "playData": {
+    "songVariations": [],
+    "difficulties": [
+      "easy",
+      "normal",
+      "hard"
+    ],
+    "characters": {
+      "player": "bf",
+      "girlfriend": "gf",
+      "opponent": "La",
+      "instrumental": "",
+      "altInstrumentals": [],
+      "opponentVocals": [
+        "La"
+      ],
+      "playerVocals": [
+        "bf"
+      ]
+    },
+    "stage": "Lalaland",
+    "album": "hielifico chart pack",
+    "noteStyle": "funkin",
+    "ratings": {
+      "easy": 5,
+      "normal": 7,
+      "hard": 8
+    },
+    "previewStart": 0,
+    "previewEnd": 0
+  },
+  "generatedBy": "Chart Editor GCD",
+  "timeFormat": "ms",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 120,
+      "n": 4,
+      "d": 4
+    }
+  ]
+}

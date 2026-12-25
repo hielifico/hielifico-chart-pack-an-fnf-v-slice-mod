@@ -25,7 +25,7 @@
   "isPixel": false,
   "danceEvery": 1,
   "singTime": 8,
-  "flipX": true,
+  "flipX": false,
   "startingAnimation": "idle",
   "animations": [
     {

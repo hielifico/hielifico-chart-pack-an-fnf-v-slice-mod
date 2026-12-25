@@ -1,0 +1,25 @@
+import funkin.modding.module.Module;
+import funkin.ui.title.TitleState;
+import funkin.graphics.FunkinSprite;
+import flixel.FlxG;
+
+class TitleBadge extends Module {
+    public function new() {
+        super('TitleBadge');
+    }
+
+    override function onStateChangeEnd(event) {
+        super.onStateChangeEnd(event);
+
+        if (Std.isOfType(event.targetState, TitleState)) {
+            var badge = new FunkinSprite();
+            badge.loadGraphic(Paths.image('ui/mi_simbolo_hk'));
+            
+            badge.x = 20;
+            badge.y = FlxG.height - badge.height - 20;
+            badge.antialiasing = true;
+
+            event.targetState.add(badge);
+        }
+    }
+}

@@ -21,11 +21,11 @@
     "characters": {
       "player": "bf",
       "girlfriend": "gf",
-      "opponent": "La",
+      "opponent": "la",
       "instrumental": "",
       "altInstrumentals": [],
       "opponentVocals": [
-        "La"
+        "la"
       ],
       "playerVocals": [
         "bf"
@@ -35,14 +35,14 @@
     "album": "hielifico chart pack",
     "noteStyle": "funkin",
     "ratings": {
-      "easy": 5,
-      "normal": 7,
-      "hard": 8
+      "easy": 3,
+      "normal": 5,
+      "hard": 0
     },
     "previewStart": 0,
     "previewEnd": 0
   },
-  "generatedBy": "Chart Editor GCD",
+  "generatedBy": "Slice GCD",
   "timeFormat": "ms",
   "timeChanges": [
     {

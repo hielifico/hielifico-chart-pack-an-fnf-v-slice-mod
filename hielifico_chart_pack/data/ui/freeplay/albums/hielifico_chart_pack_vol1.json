@@ -4,5 +4,19 @@
   "artists": ["hielifico"],
   "albumArtAsset": "freeplay/albumRoll/hielifico_chart_pack_vol1",
   "albumTitleAsset": "freeplay/albumRoll/hielifico_chart_pack_vol1-text",
-  "albumTitleOffsets": [10, 5]
+  "albumTitleOffsets": [10, 5],
+  "albumTitleAnimations": [
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "frameRate": 24,
+      "looped": true
+    },
+    {
+      "name": "switch",
+      "prefix": "switch",
+      "frameRate": 24,
+      "looped": false
+    }
+  ]
 }

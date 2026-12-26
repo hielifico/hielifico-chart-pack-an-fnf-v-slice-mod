@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "name": "hielifico chart pack vol.1",
+  "artists": ["hielifico"],
+  "albumArtAsset": "freeplay/albumRoll/hielifico_chart_pack_vol1",
+  "albumTitleAsset": "freeplay/albumRoll/hielifico_chart_pack_vol1-text",
+  "albumTitleOffsets": [10, 5]
+}

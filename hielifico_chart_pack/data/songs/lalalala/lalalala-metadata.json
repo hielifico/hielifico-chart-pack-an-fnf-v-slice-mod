@@ -21,18 +21,18 @@
     "characters": {
       "player": "bf",
       "girlfriend": "gf",
-      "opponent": "la",
+      "opponent": "La",
       "instrumental": "",
       "altInstrumentals": [],
       "opponentVocals": [
-        "la"
+        "La"
       ],
       "playerVocals": [
         "bf"
       ]
     },
     "stage": "Lalaland",
-    "album": "hielifico chart pack",
+    "album": "hielifico chart pack vol.1",
     "noteStyle": "funkin",
     "ratings": {
       "easy": 3,
